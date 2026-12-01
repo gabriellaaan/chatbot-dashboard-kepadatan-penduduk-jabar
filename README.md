@@ -41,7 +41,7 @@ Pada pengujian, chatbot menjawab dengan benar sebesar **55,45%**.
 
 ## Data
 
-Dataset bersumber dari **Open Data Jabar** dan **Badan Pusat Statistik (BPS)**. Dataset tidak disertakan di repo ini. `app.py` membaca file berikut dari folder yang sama:
+Dataset bersumber dari **Open Data Jabar** dan **Badan Pusat Statistik (BPS)**. Dataset disertakan pada folder 'data' di repo ini. `app.py` membaca file berikut dari folder yang sama:
 
 | File | Isi |
 |---|---|
