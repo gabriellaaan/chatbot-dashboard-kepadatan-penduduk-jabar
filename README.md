@@ -63,5 +63,3 @@ streamlit run app.py
 ## Penulis
 
 Gabriella Mustika Anugraheni, Raditio Ananto Hargiyanto
-S1 Sains Data, Universitas Logistik dan Bisnis Internasional (ULBI)
-Proyek Terintegrasi II, 2025
